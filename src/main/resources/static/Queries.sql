@@ -1,0 +1,1 @@
+CREATE DATABASE redis_demo;
